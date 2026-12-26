@@ -11,4 +11,4 @@ Formyoula watches you perform any exercise of your choosing through your camera,
 <P>- Home page with popular and favourited exercises</P>
 <p>- Ability to upload videos to be assessed for proper form</p>
 
-Currently a work in progress - feedback and ideas are always welcome! :)
+Currently a work in progress - suggestions and ideas are always welcome! :)
